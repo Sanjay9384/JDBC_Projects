@@ -27,10 +27,19 @@ public class BankMain {
 				DepositMoney deposit = new DepositMoney();
 				break;
 			}
-				
+			case 3:
+					{
+						
+					}
+				case 4:
+					{
+						
+					}
+				default:{ System.out.println("Please choose valid action");}
 			}
 			
 		}
 	}
 
 }
+
